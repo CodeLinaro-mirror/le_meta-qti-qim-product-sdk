@@ -40,6 +40,7 @@ do_generate_qim_prod_sdk[depends] = " \
          qcom-qnn-sdk:do_package_write_ipk \
          onnx:do_package_write_ipk \
          onnxruntime:do_package_write_ipk \
+         onnxruntime-qnn:do_package_write_ipk \
          protobuf:do_package_write_ipk \
          ${GST_ML_PLUGINS} \
          qcom-qim-sdk:do_generate_qim_sdk \
